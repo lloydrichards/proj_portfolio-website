@@ -1,3 +1,34 @@
+# [1.26.0](https://github.com/lloydrichards/proj_portfolio-website/compare/v1.25.0...v1.26.0) (2026-12-02)
+
+
+### Content
+
+* clarify README intro ([3a62e6b](https://github.com/lloydrichards/proj_portfolio-website/commit/3a62e6b1bbdf41aa6ef5ad4fc44cb9a9c1ef7b93))
+* **labs:** draft the SSZVIS chart builder article ([fcb1833](https://github.com/lloydrichards/proj_portfolio-website/commit/fcb183370bb1368dd22f92b85338311937fa0e77))
+* **labs:** draft the SSZVIS MCP Apps article ([8e97663](https://github.com/lloydrichards/proj_portfolio-website/commit/8e976639eb2c6c03ac53f8c6d6c475a9a18dcc0f))
+* **labs:** refine SSZVIS titles and descriptions ([7c313fd](https://github.com/lloydrichards/proj_portfolio-website/commit/7c313fd6ff44d8bec650b9531071d18c2dc0a805))
+
+
+### Features
+
+* **labs:** publish the SSZVIS chart builder article ([182b03a](https://github.com/lloydrichards/proj_portfolio-website/commit/182b03a08519d161f8675ee91c74e7797bc61c71))
+* **labs:** publish the SSZVIS MCP Apps article ([974fda4](https://github.com/lloydrichards/proj_portfolio-website/commit/974fda4dfc9b6cc40f63280aaa204fcf6d452ea4))
+
+
+### Fixed
+
+* **labs:** address SSZVIS article review feedback ([2af3b99](https://github.com/lloydrichards/proj_portfolio-website/commit/2af3b99e1f5f2f39f4079c53f5b8815d04dacda8))
+* **labs:** align ANSI terminal previews with effect-boxes ([6ee835e](https://github.com/lloydrichards/proj_portfolio-website/commit/6ee835e5b191e142fe3bebbf6b0402c689c9c3a9))
+* **content:** connect lab articles to project write-ups ([1c3a95a](https://github.com/lloydrichards/proj_portfolio-website/commit/1c3a95ac311c8cd2dcb4b223bf08f9b057acd229))
+* **labs:** improve captions, code blocks, and mobile diagrams ([9616835](https://github.com/lloydrichards/proj_portfolio-website/commit/961683518b93b287d65c7f7b3d7268704133a759))
+* **labs:** make Mermaid directory trees readable and accessible ([dee034c](https://github.com/lloydrichards/proj_portfolio-website/commit/dee034c7cb90340703d9c73c2bb7c4e167d68601))
+* **labs:** preserve ANSI terminal contrast and colors ([36dad67](https://github.com/lloydrichards/proj_portfolio-website/commit/36dad670d82970699c2bb7d457137d51defc724d))
+* **labs:** render directory trees with Mermaid ([36e6bfc](https://github.com/lloydrichards/proj_portfolio-website/commit/36e6bfce1d8932253b72287068c1ae71265bf6f0))
+* **labs:** reserve space for code copy on touch ([bc5d68b](https://github.com/lloydrichards/proj_portfolio-website/commit/bc5d68ba2a6ef290faae22668bdadc2eea914d7a))
+* **labs:** resolve SSZVIS social artwork paths ([9afa6cc](https://github.com/lloydrichards/proj_portfolio-website/commit/9afa6ccf2d62b80ec1dcc73e0fdd7328f9986c35))
+* **labs:** show Mermaid source for directory diagrams ([7e71eb9](https://github.com/lloydrichards/proj_portfolio-website/commit/7e71eb99b476be3af3f7fa358f76370805ef1edf))
+* **labs:** unify floating controls and fix Mermaid tooltips ([0e3d3a2](https://github.com/lloydrichards/proj_portfolio-website/commit/0e3d3a2fcd5d213d5ba4c8cb8ffc1333bbf12d48))
+
 # [1.25.0](https://github.com/lloydrichards/proj_portfolio-website/compare/v1.24.0...v1.25.0) (2026-11-24)
 
 
